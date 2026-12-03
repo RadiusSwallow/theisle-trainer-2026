@@ -1,0 +1,6 @@
+# ap4j-aacbc8
+composer.lock
+*.tsbuildinfo
+.DS_Store
+*.exe
+*.log
